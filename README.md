@@ -14,3 +14,5 @@
 real-world data examples.
 
 5.**`loops_and_list_comprehensions.ipynb`**: Iteration using `for` loops, list comprehensions, sequential list comparisons, and Monte Carlo Signal gain estimation.
+
+6.**`strings_and_dictionaries.ipynb`**: String manipulation, token normalization, dictionary construction, and keyword-based document search utilities.
