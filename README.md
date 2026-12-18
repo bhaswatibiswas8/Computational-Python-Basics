@@ -10,4 +10,5 @@
 
 3.**`booleans_and_conditionals.ipynb`**: Boolean expressions, comparison and logical operators, conditional branching (`if`,`elif`, `else`), and decision-making workflows in Python.
 
-4.**`lists.ipynb`**: List indexing, slicing, length calculation, in-place element swapping, and conditional list lookup using sports analytics and real-world data examples.
+4.**`lists.ipynb`**: List indexing, slicing, length calculation, in-place element swapping, and conditional list lookup using sports analytics and 
+real-world data examples.
