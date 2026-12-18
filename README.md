@@ -12,3 +12,5 @@
 
 4.**`lists.ipynb`**: List indexing, slicing, length calculation, in-place element swapping, and conditional list lookup using sports analytics and 
 real-world data examples.
+
+5.**`loops_and_list_comprehensions.ipynb`**: Iteration using `for` loops, list comprehensions, sequential list comparisons, and Monte Carlo Signal gain estimation.
