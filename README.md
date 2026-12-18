@@ -1,5 +1,6 @@
 # Computational Python Basics
 **Author:**Bhaswati Biswas
+
   A structured collection of foundational Python notebooks focusing on clean coding practices, modular functions, and mathematical/scientific problem-solving.
 
 ### Repository Contents
