@@ -4,6 +4,8 @@
   A structured collection of foundational Python notebooks focusing on clean coding practices, modular functions, and mathematical/scientific problem-solving.
 
 ### Repository Contents
-1. **`syntax_variables_and_numbers.ipynb`**: Variable assignments, arithmetic precision, list operations, and modulo applications using scientific constants and satellite data examples.
-2. **`functions_and_getting_help.ipynb`**: Defining Custom Python functions, default parameters, docstrings, and numerical rounding utilities.
+1.**`syntax_variables_and_numbers.ipynb`**: Variable assignments, arithmetic precision, list operations, and modulo applications using scientific constants and satellite data examples.
+ 
+2.**`functions_and_getting_help.ipynb`**: Defining Custom Python functions, default parameters, docstrings, and numerical rounding utilities.
+
 3.**`booleans_and_conditionals.ipynb`**: Boolean expressions, comparison and logical operators, conditional branching (`if`,`elif`, `else`), and decision-making workflows in Python.
